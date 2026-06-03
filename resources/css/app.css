@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        font-family: 'Heebo', system-ui, sans-serif;
+    }
+    /* Smooth scrolling for RTL layouts */
+    * {
+        scroll-behavior: smooth;
+    }
+}
+
+@layer components {
+    /* Shared form input styling used across all CRUD views */
+    .form-input-rtl {
+        @apply block w-full rounded-lg border border-slate-200 bg-white px-3 py-2.5 text-sm text-slate-900 shadow-sm placeholder:text-slate-400 focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20 transition;
+    }
+    .form-label {
+        @apply block text-sm font-semibold text-slate-700 mb-1.5;
+    }
+    .btn-primary {
+        @apply inline-flex items-center gap-2 rounded-lg bg-indigo-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 transition disabled:opacity-50 disabled:cursor-not-allowed;
+    }
+    .btn-secondary {
+        @apply inline-flex items-center gap-2 rounded-lg border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-700 shadow-sm hover:bg-slate-50 focus:outline-none focus:ring-2 focus:ring-slate-300 transition;
+    }
+    .btn-danger {
+        @apply inline-flex items-center gap-2 rounded-lg bg-red-600 px-4 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-red-700 focus:outline-none focus:ring-2 focus:ring-red-500 focus:ring-offset-2 transition;
+    }
+    .btn-sm {
+        @apply px-3 py-1.5 text-xs;
+    }
+    .card {
+        @apply bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden;
+    }
+    .badge {
+        @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold;
+    }
+    .badge-indigo  { @apply bg-indigo-50  text-indigo-700  ring-1 ring-indigo-100;  }
+    .badge-emerald { @apply bg-emerald-50 text-emerald-700 ring-1 ring-emerald-100; }
+    .badge-amber   { @apply bg-amber-50   text-amber-700   ring-1 ring-amber-100;   }
+    .badge-red     { @apply bg-red-50     text-red-700     ring-1 ring-red-100;     }
+    .badge-slate   { @apply bg-slate-50   text-slate-600   ring-1 ring-slate-200;   }
+    .form-error    { @apply mt-1.5 text-xs text-red-600; }
+}
