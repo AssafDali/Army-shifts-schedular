@@ -6,7 +6,7 @@
 
 An enterprise-grade, algorithm-driven military scheduling system built on Laravel. Designed to manage complex base deployments, enforce physical rest constraints, and automatically optimize fatigue distribution across a rotating 86-man infantry company.
 
-## 🧠 Core Scheduling Engine
+##  Core Scheduling Engine
 
 The scheduling heart of the application (`GenerateScheduleService.php`) utilizes a multi-tiered greedy heuristic algorithm to assign shifts chronologically. It balances absolute physical requirements (hard constraints) with long-term fairness (soft constraints).
 
@@ -18,7 +18,7 @@ When a schedule must be recalculated mid-week (e.g., due to sudden absences or o
 
 ---
 
-## ⚙️ Operational Rules & Constraints
+##  Operational Rules & Constraints
 
 Real-world military logistics are baked directly into the penalty pipelines.
 
@@ -38,7 +38,7 @@ The greedy algorithm respects rank structure. Roles explicitly tagged as `מ"פ`
 
 ---
 
-## 📊 Workload BI & Analytics
+##  Workload BI & Analytics
 
 A dynamic, analytical dashboard (`WorkloadController.php`) provides the command staff with immediate visibility into the physical state of the company.
 
